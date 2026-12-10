@@ -1,0 +1,49 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": ["Hello", "Hi", "Hey", "Good morning"],
+            "responses": ["Hello! I am TSP AI. How can I help you today?"]
+        },
+        {
+            "tag": "identity",
+            "patterns": ["Who are you", "What is your name", "What are you"],
+            "responses": ["I am TSP AI, an intelligent assistant powered by Python and machine learning."]
+        },
+        {
+            "tag": "creator",
+            "patterns": ["Who created you", "Who made you", "Who developed you"],
+            "responses": ["I am part of Tea Sovanpanha's Python Pro final project."]
+        },
+        {
+            "tag": "python",
+            "patterns": ["What is Python", "Explain Python", "Tell me about Python"],
+            "responses": ["Python is a programming language used for AI, data science and web development."]
+        },
+        {
+            "tag": "ai",
+            "patterns": ["What is AI", "Explain artificial intelligence", "What is artificial intelligence"],
+            "responses": ["Artificial intelligence allows machines to perform tasks that normally require human intelligence."]
+        },
+        {
+            "tag": "machine_learning",
+            "patterns": ["What is machine learning", "Explain machine learning", "What is ML"],
+            "responses": ["Machine learning allows computers to learn patterns from data and make predictions."]
+        },
+        {
+            "tag": "study",
+            "patterns": ["How to study", "Give me study tips", "Help me study"],
+            "responses": ["Create a study schedule, practise regularly and take short breaks to maintain focus."]
+        },
+        {
+            "tag": "thanks",
+            "patterns": ["Thank you", "Thanks", "Thanks for helping"],
+            "responses": ["You're welcome! I'm always happy to help."]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["Bye", "Goodbye", "See you later"],
+            "responses": ["Goodbye! Thank you for using TSP AI."]
+        }
+    ]
+}

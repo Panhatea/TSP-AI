@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSP AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="brand">TSP AI</div>
+        <p class="subtitle">Intelligent Assistant</p>
+
+        <button id="clear-btn" class="new-chat">
+            + New Chat
+        </button>
+
+        <div class="sidebar-info">
+            <h3>About TSP AI</h3>
+            <p>Powered by Python and Machine Learning.</p>
+            <p>Model: K-Nearest Neighbors</p>
+        </div>
+
+        <div class="profile">
+            <div class="avatar">TP</div>
+            <div>
+                <strong>Tea Sovanpanha</strong>
+                <p>Developer</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="header">
+            <h2>TSP AI 1.0</h2>
+            <span class="status">● Online</span>
+        </header>
+
+        <div id="chat-box" class="chat-box">
+
+            <div id="welcome" class="welcome">
+                <div class="logo">TSP</div>
+                <h1>How can I help you today?</h1>
+                <p>Your personal machine learning assistant.</p>
+
+                <div class="suggestions">
+                    <button class="suggestion">
+                        What is Python?
+                    </button>
+
+                    <button class="suggestion">
+                        What is AI?
+                    </button>
+
+                    <button class="suggestion">
+                        Explain machine learning
+                    </button>
+
+                    <button class="suggestion">
+                        Who created you?
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="input-area">
+            <form id="chat-form">
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Message TSP AI..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="send-btn">
+                    ↑
+                </button>
+            </form>
+
+            <p class="disclaimer">
+                TSP AI is an experimental machine learning assistant.
+            </p>
+        </div>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
